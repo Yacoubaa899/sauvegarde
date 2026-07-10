@@ -12,7 +12,7 @@ display: flex;
 justify-content: center;
 align-items: center;
 min-height: 100vh;
-background: red;
+background: url(./img.jpeg);
 background-size: cover;
 background-position: center;
 }
